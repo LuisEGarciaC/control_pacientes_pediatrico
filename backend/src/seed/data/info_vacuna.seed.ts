@@ -1,0 +1,17 @@
+export const infoVacunaSeedData = [
+  { vacuna: 'BCG', descripcion: 'Bacilo de Calmette-Guérin (tuberculosis)', edad_recomendada: 'Al nacer' },
+  { vacuna: 'Hepatitis B', descripcion: 'Hepatitis B recombinante', edad_recomendada: 'Al nacer, 2 y 6 meses' },
+  { vacuna: 'Pentavalente', descripcion: 'Difteria, tosferina, tétanos, Hib, Hepatitis B', edad_recomendada: '2, 4 y 6 meses' },
+  { vacuna: 'Rotavirus', descripcion: 'Rotavirus oral', edad_recomendada: '2 y 4 meses' },
+  { vacuna: 'Neumococo', descripcion: 'Neumococo conjugada', edad_recomendada: '2, 4 y 12 meses' },
+  { vacuna: 'Polio', descripcion: 'Poliomielitis inactivada', edad_recomendada: '2, 4 y 18 meses' },
+  { vacuna: 'SRP', descripcion: 'Sarampión, paperas, rubeola', edad_recomendada: '12 y 18 meses' },
+  { vacuna: 'Varicela', descripcion: 'Varicela', edad_recomendada: '15 meses' },
+  { vacuna: 'Hepatitis A', descripcion: 'Hepatitis A inactivada', edad_recomendada: '18 meses' },
+  { vacuna: 'Influenza', descripcion: 'Influenza estacional', edad_recomendada: 'Anual desde 6 meses' },
+  { vacuna: 'COVID-19', descripcion: 'COVID-19 ARNm', edad_recomendada: 'A partir de 6 meses' },
+  { vacuna: 'Fiebre Amarilla', descripcion: 'Fiebre Amarilla atenuada', edad_recomendada: '12 meses' },
+  { vacuna: 'Meningococo', descripcion: 'Meningococo conjugada', edad_recomendada: '11-12 años' },
+  { vacuna: 'VPH', descripcion: 'Virus del papiloma humano', edad_recomendada: '9-14 años (2 dosis)' },
+  { vacuna: 'Tdap', descripcion: 'Tétanos, difteria, tosferina acelular', edad_recomendada: '11-12 años (refuerzo)' },
+];

@@ -1,0 +1,33 @@
+'use client';
+
+import { useEffect } from 'react';
+import { useRouter } from 'next/navigation';
+import LoginForm from '@/components/auth/LoginForm';
+import { useUser } from '@/hooks/useUser';
+
+export default function LoginPage() {
+  const { isAuthenticated, isLoading } = useUser();
+  const router = useRouter();
+
+  useEffect(() => {
+    if (!isLoading && isAuthenticated) {
+      router.replace('/');
+    }
+  }, [isAuthenticated, isLoading, router]);
+
+  if (isLoading) {
+    return (
+      <div className="flex items-center justify-center min-h-[60vh]">
+        <div className="h-8 w-8 animate-spin rounded-full border-4 border-blue-600 border-t-transparent" />
+      </div>
+    );
+  }
+
+  if (isAuthenticated) return null;
+
+  return (
+    <div className="flex items-center justify-center min-h-[60vh] px-4 py-12">
+      <LoginForm />
+    </div>
+  );
+}
